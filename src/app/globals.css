@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+:root { --background: #09090b; --foreground: #fafafa; }
+body { background: var(--background); color: var(--foreground); overflow-x: hidden; }
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #3f3f46; border-radius: 4px; }
+html { scroll-behavior: smooth; }
+* { -webkit-tap-highlight-color: transparent; }
